@@ -1,0 +1,8 @@
+Write a complete Python 3 program that solves the programming problem below.
+Use only the Python standard library. Read from standard input and write to
+standard output exactly as specified. Follow the input limits and output format.
+Return only the program, without explanations or Markdown fences.
+
+The original problem statement is provided as HTML. Read its text, mathematics,
+tables, and sample input/output. Referenced problem images, when present, are
+attached after the HTML and identified by their original URLs.

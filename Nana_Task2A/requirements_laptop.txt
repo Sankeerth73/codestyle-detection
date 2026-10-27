@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# This script uses Python 3.10+ and its standard library, including urllib.
