@@ -1,0 +1,44 @@
+{
+  "completed_at_utc": "2026-10-28T22:49:05.678241+00:00",
+  "pairs_checked": 24,
+  "pairs_kept": 11,
+  "pairs_dropped": 13,
+  "human_status_counts": {
+    "PASS": 24
+  },
+  "ai_status_counts": {
+    "PASS": 11,
+    "WRONG_OUTPUT": 8,
+    "RUNTIME_ERROR": 3,
+    "SYNTAX_ERROR": 1,
+    "TIMEOUT": 1
+  },
+  "runner": {
+    "image": "/courses/CS6983.202710/students/somuah.n/codestyle-detection/containers/python312.sif",
+    "image_sha256": "a51bdd63d245fd5f339e5d7d2a6b1048c731e747b03719849f960d13540a6c34",
+    "apptainer_version": "1.2.5-1.el9",
+    "python_version": "3.12.16"
+  },
+  "limits": {
+    "cpu_seconds": 3,
+    "wall_seconds": 8,
+    "memory_mb": 256,
+    "output_bytes": 1048576
+  },
+  "inputs": [
+    {
+      "path": "pilot_human.jsonl",
+      "sha256": "da3a0ddbd853195f6aff9e0e89d41a64fcb017430e2a2567cb68939d5e280a02"
+    },
+    {
+      "path": "ai_gpt.jsonl",
+      "sha256": "8d7b2d63590abb6a378c1052474d421bc992bd3bbbc65b85b2dd10dd3012a9b0"
+    },
+    {
+      "path": "ai_qwen.jsonl",
+      "sha256": "702dc95a0a213bbdb09cfc5274802ffb83cced349c8c8b722af27d761db08629"
+    }
+  ],
+  "comparison": "exact bytes, then whitespace tokens; no numeric tolerance",
+  "scope": "Supplied Week 1 sample files only; passing does not establish full correctness."
+}
