@@ -1,0 +1,77 @@
+{
+  "completed_at_utc": "2026-10-29T00:00:30.932069+00:00",
+  "original_solutions": 22,
+  "candidate_edits": 66,
+  "edits_kept": 63,
+  "edits_dropped": 3,
+  "identity_control_counts": {
+    "STABLE": 22
+  },
+  "by_edit_type": {
+    "format": {
+      "attempted": 22,
+      "kept": 20,
+      "dropped": 2,
+      "drop_reasons": {
+        "NO_CHANGE": 2
+      }
+    },
+    "naming": {
+      "attempted": 22,
+      "kept": 21,
+      "dropped": 1,
+      "drop_reasons": {
+        "NO_CHANGE": 1
+      }
+    },
+    "comments": {
+      "attempted": 22,
+      "kept": 22,
+      "dropped": 0,
+      "drop_reasons": {}
+    }
+  },
+  "kept_by_label": {
+    "human": 30,
+    "machine": 33
+  },
+  "kept_by_generator": {
+    "human": 30,
+    "gpt-4o-mini": 21,
+    "Qwen/Qwen2.5-Coder-7B-Instruct": 12
+  },
+  "runner": {
+    "image": "/courses/CS6983.202710/students/somuah.n/codestyle-detection/containers/python312.sif",
+    "image_sha256": "a51bdd63d245fd5f339e5d7d2a6b1048c731e747b03719849f960d13540a6c34",
+    "apptainer_version": "1.2.5-1.el9",
+    "python_version": "3.12.16"
+  },
+  "limits": {
+    "cpu_seconds": 3,
+    "wall_seconds": 8,
+    "memory_mb": 256,
+    "output_bytes": 1048576
+  },
+  "host_python_version": "3.12.4",
+  "black_version": "26.10.1",
+  "inputs": [
+    {
+      "path": "pilot_set.jsonl",
+      "sha256": "d88eea305d1ba641c277f8c0cadf25e3b59ccd584eea09a6957483d552632ebc"
+    },
+    {
+      "path": "edited.jsonl",
+      "sha256": "5046cf13ed7887d1cc43a9e16fe7425c2dfc072a05f3ae3b11ba52bfd867666f"
+    },
+    {
+      "path": "validation_summary.json",
+      "sha256": "1513728dd66279906a7e73c6137cca40ce29cbdaa7edc6b72aca34ee6346bf37"
+    },
+    {
+      "path": "validation_results.jsonl",
+      "sha256": "e08c6e13eb1ec692f7fe62b734e97d767e3f415f2191a666b46464a9bb42a0ff"
+    }
+  ],
+  "comparison": "Both originals and edit must pass Task 3 sample comparison; identity and edit stdout must match baseline byte for byte.",
+  "scope": "Supplied sample files only; not proof of equivalence for every possible input."
+}
