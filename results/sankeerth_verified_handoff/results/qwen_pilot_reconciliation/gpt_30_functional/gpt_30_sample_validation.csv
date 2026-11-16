@@ -1,0 +1,45 @@
+problem_id,status,return_code,execution_seconds,output_bytes,generation_model,stderr,error
+p02795,PASS,0,0.0937,2,GPT-4o-mini,,
+p00445,WRONG_ANSWER,0,0.0467,12,GPT-4o-mini,,
+p00048,PASS,0,0.0444,43,GPT-4o-mini,,
+p03143,WRONG_ANSWER,0,0.0749,2,GPT-4o-mini,,
+p01680,WRONG_ANSWER,0,0.1574,15,GPT-4o-mini,,
+p01442,WRONG_ANSWER,0,0.0698,9,GPT-4o-mini,,
+p01052,WRONG_ANSWER,0,0.0508,5,GPT-4o-mini,,
+p00616,WRONG_ANSWER,0,0.0354,6,GPT-4o-mini,,
+p03961,RUNTIME_ERROR,1,0.0543,0,GPT-4o-mini,"Traceback (most recent call last):
+  File ""/validation/solutions/p03961.py"", line 50, in <module>
+    main()
+  File ""/validation/solutions/p03961.py"", line 37, in main
+    current_perm[i] = available_numbers.pop()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'pop from an empty set'
+",
+p00378,WRONG_ANSWER,0,0.0473,4,GPT-4o-mini,,
+p02913,PASS,0,0.0487,2,GPT-4o-mini,,
+p03826,PASS,0,0.0644,3,GPT-4o-mini,,
+p02465,PASS,0,0.0404,6,GPT-4o-mini,,
+p00341,WRONG_ANSWER,0,0.0855,4,GPT-4o-mini,,
+p02653,WRONG_ANSWER,0,0.059,2,GPT-4o-mini,,
+p02257,PASS,0,0.0496,2,GPT-4o-mini,,
+p00058,PASS,0,0.0452,14,GPT-4o-mini,,
+p03974,WRONG_ANSWER,0,0.0402,10,GPT-4o-mini,,
+p03609,PASS,0,0.0693,3,GPT-4o-mini,,
+p01023,PASS,0,0.0816,3,GPT-4o-mini,,
+p01096,WRONG_ANSWER,0,0.0525,10,GPT-4o-mini,,
+p02386,PASS,0,0.0346,3,GPT-4o-mini,,
+p02703,WRONG_ANSWER,0,0.0497,6,GPT-4o-mini,,
+p03501,PASS,0,0.0546,4,GPT-4o-mini,,
+p02566,PASS,0,0.0478,3,GPT-4o-mini,,
+p00866,RUNTIME_ERROR,1,0.0515,0,GPT-4o-mini,"Traceback (most recent call last):
+  File ""/validation/solutions/p00866.py"", line 71, in <module>
+    main()
+  File ""/validation/solutions/p00866.py"", line 64, in main
+    start_ticks, end_ticks = find_shortest_interval(watches)
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+",
+p03041,PASS,0,0.0304,4,GPT-4o-mini,,
+p02830,PASS,0,0.0472,5,GPT-4o-mini,,
+p02938,PASS,0,0.0349,2,GPT-4o-mini,,
+p03649,PASS,0,0.0417,2,GPT-4o-mini,,

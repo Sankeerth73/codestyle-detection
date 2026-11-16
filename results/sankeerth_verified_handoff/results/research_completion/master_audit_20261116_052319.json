@@ -1,0 +1,59 @@
+{
+  "generated_at_utc": "2026-11-16T05:23:19.866074+00:00",
+  "mode": "read_only_inputs_new_reports_only",
+  "human": {
+    "records": 150,
+    "validation": {
+      "PASS": 140,
+      "RUNTIME_ERROR": 6,
+      "WRONG_OUTPUT": 4
+    }
+  },
+  "pilot": {
+    "rows": 48,
+    "unique_problems": 24,
+    "all_detector_scores_finite": true
+  },
+  "qwen": {
+    "main_records": 63,
+    "validation": {
+      "PASS": 23,
+      "WRONG_ANSWER": 15,
+      "RUNTIME_ERROR": 10,
+      "TIMEOUT": 1,
+      "MISSING": 14
+    },
+    "recovery_candidates": 1,
+    "recovery_problem_ids": [
+      "p01052"
+    ]
+  },
+  "gpt_expansion": {
+    "records": 30,
+    "validation": {
+      "PASS": 16,
+      "WRONG_ANSWER": 12,
+      "RUNTIME_ERROR": 2
+    }
+  },
+  "binoculars": {
+    "rows": 43,
+    "verified": true
+  },
+  "milestones": {
+    "pilot_scores_verified": true,
+    "human_validation_recorded": true,
+    "qwen_main_150_validated": false,
+    "gpt_expansion_30_validated": false,
+    "binoculars_43_verified": true,
+    "full_150_pairs_verified": false,
+    "all_full_dataset_detector_scores_verified": false,
+    "calibration_thresholds_frozen": false,
+    "heldout_evaluation_complete": false,
+    "full_style_robustness_complete": false,
+    "normalization_countermeasure_complete": false,
+    "full_statistical_analysis_complete": false,
+    "final_paper_verified": false
+  },
+  "important_note": "Recovered PASS records are candidates only. They require original prompt, problem, code hash, and validation provenance checks before merging. Full research tasks are not automatically completed."
+}
