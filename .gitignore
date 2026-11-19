@@ -1,0 +1,15 @@
+
+# Local execution artifacts (not part of the research submission)
+__pycache__/
+*.py[cod]
+*.log
+*.out
+*.err
+*.zip
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+results/**/checkpoints/

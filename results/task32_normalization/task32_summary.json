@@ -1,0 +1,23 @@
+{
+  "counts_by_edit_type": {
+    "comments": 185,
+    "format": 178,
+    "naming": 178
+  },
+  "detector_scoring": "NOT RUN (Task33)",
+  "functional_execution": "NOT RUN (Task33)",
+  "limitation": "Sample functional equivalence must be checked in Task33. AST equivalence and matching code hashes alone do not prove runtime equivalence on all inputs.",
+  "normalization": "AST unparse for formatting/comments; conservative deterministic alpha-renaming of eligible assigned identifiers",
+  "originals": 200,
+  "parent_canonical_matches_by_edit_type": {
+    "comments": 185,
+    "format": 178,
+    "naming": 178
+  },
+  "scope": "held-out evaluation only",
+  "source": "Task28 originals and Task29 validated edits",
+  "task": 32,
+  "total_normalized": 741,
+  "unique_normalized_hashes": 200,
+  "validated_edits": 541
+}

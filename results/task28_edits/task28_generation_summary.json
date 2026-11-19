@@ -1,0 +1,38 @@
+{
+  "task": 28,
+  "created_at_utc": "2026-11-17T01:42:59.675763+00:00",
+  "scope": "held-out evaluation only",
+  "selection_policy": "original 100 evaluation problems / 200 programs",
+  "source_task24_input": "results/task24_main/canonical_300_scoring_inputs.jsonl",
+  "source_task24_input_sha256": "094ed3f53a97bf386278a6efdc18081d384386c6dbb8216d43e290dc3869284a",
+  "source_task24_verified_scores_csv": "results/task24_main/task24_verified_300_scores.csv",
+  "python_version": "3.12.4",
+  "black_version": "26.10.1",
+  "transformation_source": "Original pilot task4_common.py, copied without algorithm changes",
+  "editing_policy": "Independent edits from each unchanged original; no stacking or score-dependent choices",
+  "original_programs": 200,
+  "original_pairs": 100,
+  "original_human": 100,
+  "original_gpt": 50,
+  "original_qwen": 50,
+  "candidate_rows": 600,
+  "counts_by_type": {
+    "format": {
+      "CHANGED": 193,
+      "NO_CHANGE": 7
+    },
+    "naming": {
+      "CHANGED": 193,
+      "NO_CHANGE": 7
+    },
+    "comments": {
+      "CHANGED": 200
+    }
+  },
+  "total_changed_candidates": 586,
+  "total_no_change": 14,
+  "total_generation_errors": 0,
+  "functional_validation": "NOT_RUN; defer to Task29",
+  "identity_controls": "NOT_RUN; defer to Task29",
+  "detector_scoring": "NOT_RUN; defer to Task30"
+}

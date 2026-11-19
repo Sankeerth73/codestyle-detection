@@ -1,0 +1,2 @@
+*.csv whitespace=cr-at-eol
+results/task36_final/*.md whitespace=-blank-at-eof

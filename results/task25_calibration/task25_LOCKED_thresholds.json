@@ -1,0 +1,99 @@
+{
+  "task": "25",
+  "status": "COMPLETE",
+  "selection_data": "calibration only: 50 problem pairs, 100 programs",
+  "heldout_policy": "evaluation labels and scores NOT used for threshold selection or threshold metrics",
+  "input_file": "results/task24_main/task24_verified_300_scores.csv",
+  "input_sha256": "cbbfe849f68e5d76bafee48db98962cfd32c7e5894c5b5ea2fddf30245f8b821",
+  "calibration_snapshot_sha256": "13a41dbf601f97954ebe2146f07d9e5869d5e66a2a6e26406fef67b20102412f",
+  "calibration_label_counts": {
+    "human": 50,
+    "AI": 50
+  },
+  "calibration_model_pair_counts": {
+    "GPT": 25,
+    "Qwen": 25
+  },
+  "thresholds_locked": true,
+  "no_GPU_or_model_inference": true,
+  "detectors": [
+    {
+      "detector": "Binoculars",
+      "score_column": "binoculars_score",
+      "direction": "lower",
+      "predict_AI_if": "binoculars_score <= 0.90462327003479004",
+      "threshold": 0.90462327003479,
+      "method": "maximize calibration balanced accuracy (Youden J); ties: closest to midpoint of class medians, then lower oriented score",
+      "calibration_pairs": 50,
+      "calibration_human": 50,
+      "calibration_AI": 50,
+      "calibration_AUROC": 0.854,
+      "calibration_metrics": {
+        "TP": 44,
+        "TN": 37,
+        "FP": 13,
+        "FN": 6,
+        "balanced_accuracy": 0.81,
+        "accuracy": 0.81,
+        "sensitivity_TPR": 0.88,
+        "specificity_TNR": 0.74,
+        "precision": 0.7719298245614035,
+        "F1": 0.822429906542056
+      }
+    },
+    {
+      "detector": "Fast-DetectGPT",
+      "score_column": "fast_detect_gpt_score",
+      "direction": "higher",
+      "predict_AI_if": "fast_detect_gpt_score >= 0.68160039184999999",
+      "threshold": 0.68160039185,
+      "method": "maximize calibration balanced accuracy (Youden J); ties: closest to midpoint of class medians, then lower oriented score",
+      "calibration_pairs": 50,
+      "calibration_human": 50,
+      "calibration_AI": 50,
+      "calibration_AUROC": 0.8356,
+      "calibration_metrics": {
+        "TP": 42,
+        "TN": 38,
+        "FP": 12,
+        "FN": 8,
+        "balanced_accuracy": 0.8,
+        "accuracy": 0.8,
+        "sensitivity_TPR": 0.84,
+        "specificity_TNR": 0.76,
+        "precision": 0.7777777777777778,
+        "F1": 0.8076923076923077
+      }
+    },
+    {
+      "detector": "SemEval UniXcoder",
+      "score_column": "semeval_score",
+      "direction": "higher",
+      "predict_AI_if": "semeval_score >= 0.99956616759505923",
+      "threshold": 0.9995661675950592,
+      "method": "maximize calibration balanced accuracy (Youden J); ties: closest to midpoint of class medians, then lower oriented score",
+      "calibration_pairs": 50,
+      "calibration_human": 50,
+      "calibration_AI": 50,
+      "calibration_AUROC": 0.8944,
+      "calibration_metrics": {
+        "TP": 40,
+        "TN": 45,
+        "FP": 5,
+        "FN": 10,
+        "balanced_accuracy": 0.8500000000000001,
+        "accuracy": 0.85,
+        "sensitivity_TPR": 0.8,
+        "specificity_TNR": 0.9,
+        "precision": 0.8888888888888888,
+        "F1": 0.8421052631578947
+      }
+    }
+  ],
+  "notes": [
+    "Calibration performance is optimistically biased because thresholds were selected on the same subset.",
+    "Task26 must use these exact thresholds with no updates based on held-out labels.",
+    "For Binoculars, lower native score indicates more machine-like code.",
+    "Calibration includes 24 pilot pairs; do not claim this is held-out performance."
+  ]
+}

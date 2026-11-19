@@ -1,0 +1,74 @@
+{
+  "task": 29,
+  "completed_at_utc": "2026-11-17T02:04:49.000415+00:00",
+  "source": "Task28 200 held-out evaluation programs / 600 independent candidate edits",
+  "original_programs": 200,
+  "evaluation_pairs": 100,
+  "candidates": 600,
+  "changed_candidates": 586,
+  "unchanged_candidates": 14,
+  "validated_changed_edits": 541,
+  "matched_failure_unverified_edits": 45,
+  "decision_counts": {
+    "VALIDATED_SAME_SAMPLE_OUTPUT": 541,
+    "MATCHED_FAILURE_UNVERIFIED": 45,
+    "UNCHANGED": 14
+  },
+  "by_edit_type": {
+    "format": {
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 178,
+      "MATCHED_FAILURE_UNVERIFIED": 15,
+      "UNCHANGED": 7
+    },
+    "naming": {
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 178,
+      "MATCHED_FAILURE_UNVERIFIED": 15,
+      "UNCHANGED": 7
+    },
+    "comments": {
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 185,
+      "MATCHED_FAILURE_UNVERIFIED": 15
+    }
+  },
+  "by_source": {
+    "GPT-4o-mini": {
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 146,
+      "MATCHED_FAILURE_UNVERIFIED": 3,
+      "UNCHANGED": 1
+    },
+    "Project CodeNet": {
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 291,
+      "UNCHANGED": 9
+    },
+    "Qwen2.5-Coder-7B-Instruct": {
+      "MATCHED_FAILURE_UNVERIFIED": 42,
+      "VALIDATED_SAME_SAMPLE_OUTPUT": 104,
+      "UNCHANGED": 4
+    }
+  },
+  "identity_control_counts": {
+    "STABLE_SUCCESS": 185,
+    "MATCHED_FAILURE_UNVERIFIED": 15
+  },
+  "retention_policy": "Primary edited subset includes only changed edits with stable, successful original+identity+edited execution and exact sample output equality, even if baseline output was wrong; matched failures separately flagged, not called validated.",
+  "sample_scope": "One supplied CodeNet sample per problem; passing check does not establish equivalence for arbitrary inputs.",
+  "original_code_policy": "All original programs remain in frozen Task24 dataset irrespective of functional status; Task29 does not delete or modify originals.",
+  "limits": {
+    "cpu_seconds": 3,
+    "wall_seconds": 8.0,
+    "memory_mb": 256,
+    "output_bytes": 1048576
+  },
+  "runner_metadata": {
+    "image": "/courses/CS6983.202710/students/somuah.n/codestyle-detection/containers/python312.sif",
+    "image_sha256": "a51bdd63d245fd5f339e5d7d2a6b1048c731e747b03719849f960d13540a6c34",
+    "apptainer_version": "1.2.5-1.el9",
+    "python_version": "3.12.16"
+  },
+  "input_hashes": {
+    "results/task28_edits/task28_evaluation_originals_200.jsonl": "7485f546903d09965c7d9ef807680180ed7558b2da13f91f32802869e0c2bede",
+    "results/task28_edits/task28_600_candidates.jsonl": "049d22a25a1e72ba30e351ef1737a212fc350746349ff549f44ff919f61039d1"
+  },
+  "test_manifest_sha256": "68e3b2119ac5d24a4dfff75a6062e8af74c7b4b113a64178f9f5db72457a204c",
+  "detector_scoring": "NOT_RUN: Task30 only"
+}
