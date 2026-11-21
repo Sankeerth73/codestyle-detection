@@ -1,0 +1,35 @@
+{
+  "project": "CS6983 codestyle-detection",
+  "created_utc": "2026-11-16T05:59:38.428625+00:00",
+  "branch": "research/sankeerth-verified-handoff-20261116_055938",
+  "original_research_preserved": true,
+  "github_main_preserved": true,
+  "source_commit": "4271630f01eccfae61ec1c2b442214ae1697176d",
+  "files": [
+    {
+      "source": "results/qwen_pilot_reconciliation/gpt_30_functional/gpt_30_sample_validation.csv",
+      "handoff_path": "results/sankeerth_verified_handoff/results/qwen_pilot_reconciliation/gpt_30_functional/gpt_30_sample_validation.csv",
+      "size_bytes": 1967,
+      "sha256": "00458a4444956fb55c84dac0f80fe836e54ec7e647c71196c9407bdfdce317bb"
+    },
+    {
+      "source": "results/research_completion/master_audit_20261116_052319.json",
+      "handoff_path": "results/sankeerth_verified_handoff/results/research_completion/master_audit_20261116_052319.json",
+      "size_bytes": 1591,
+      "sha256": "12041f77f6b3107ba5bc823624f9324dbe696934cb6761ab09c273bb97b53d57"
+    },
+    {
+      "source": "results/validation_150.csv",
+      "handoff_path": "results/sankeerth_verified_handoff/results/validation_150.csv",
+      "size_bytes": 4962,
+      "sha256": "605365c567585e4fb62171df8b27497e436eee80a466988441cddbabcf94de76"
+    }
+  ],
+  "notes": [
+    "These are research audit and validation artifacts.",
+    "Individual validation failures remain failures.",
+    "Pilot results do not establish final detector performance.",
+    "The complete 150-pair evaluation remains pending.",
+    "Existing collaborator files were not overwritten."
+  ]
+}
